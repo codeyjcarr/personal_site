@@ -1,0 +1,9 @@
+name: "codeys-website"
+output_dir: "."
+navbar:
+  title: "Codeys Website"
+  left:
+    - text: "Home"
+      href: index.html
+    - text: "About Me"
+      href: about.html
